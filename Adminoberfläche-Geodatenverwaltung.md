@@ -103,3 +103,11 @@ Neue Raumeinheiten können mithilfe des Buttons ![Buttonerstellen](https://user-
 Mithilfe des Buttons ![Button_Mappingexport](https://user-images.githubusercontent.com/57705514/98669642-ebc7e000-2351-11eb-9000-7fa75ab223db.png) können die Angaben über den räumlichen Datensatz in einem GeoJson exportiert und für zukünftige Implementierungen genutzt werden. 
 Liegt zu einer Raumeinheit ein GeoJson mit der für KomMonitor benötigten Struktur vor, so kann mithilfe des Buttons: ![Button_Mappingimport](https://user-images.githubusercontent.com/57705514/98669647-ecf90d00-2351-11eb-8e67-d5694a06a598.png) die gesamten Mapping-Informationen einer Raumeinheit per Klick importiert werden. Sämtliche Felder der zu den Angaben des räumlichen Datensatzes werden somit aus dem GeoJson ausgelesen und automatisch im Portal ausgefüllt. 
 
+## Raumeinheiten: Features Fortführen
+Raumeinheiten können über einen bestimmten Gültigkeitszeitraum verfügen. Verändert sich eine Raumeinheit beziehungsweise muss diese ergänzt werden, so kann dies mithilfe der Funktion ‚Features fortführen‘ (![Feature_fortführen](https://user-images.githubusercontent.com/57705514/98670079-714b9000-2352-11eb-84e9-052b5f3242cf.png)) in KomMonitor übertragen werden. Der Nutzer erhält in dieser Funktion zunächst eine Übersicht der Features der ausgewählten Raumeinheit. Im nächsten Schritt erfolgt das Mapping, bei dem Angaben über den aktualisierten räumlichen Datensatz, aus dem die Features importiert werden, gemacht werden. Eine Übersicht der dort benötigten Schritte und Angaben kann in #Anlegen einer neuen Raumeinheit eingesehen werden. Die Gültigkeitszeiträume, die in diesem Schritt angelegt werden, bestimmen ab wann die neue aktualisierte Version der Raumeinheit in KomMonitor angezeigt wird. 
+
+## Löschen einer Raumeinheit
+
+Soll eine Raumeinheit gelöscht werden, so muss diese zunächst durch einen Klick auf das Selektionsfenster ausgewählt werden. Anschließend kann diese per Klick auf den Button 
+![Löschen](https://user-images.githubusercontent.com/57705514/98670184-9d671100-2352-11eb-9e6a-a37276c1807c.png) gelöscht werden. Die Auswahl muss anschließend durch einen weiteren Klick bestätigt werden, sodass die Raumeinheit unwiderruflich gelöscht wird. Dabei werden auch sämtliche Indikatoren-Datensätze der angezeigten Raumeinheiten dauerhaft aus dem System entfernt.
+
