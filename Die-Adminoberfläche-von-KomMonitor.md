@@ -1,4 +1,4 @@
-# Die Admonoberfläche von KomMonitor
+# Die Adminoberfläche von KomMonitor
 
 Die Adminoberfläche bietet zunächst eine Übersicht mit quantitativen Informationen über die in KomMonitor enthalten Daten. So wird beispielsweise aufgezeigt, wie viele verschiedene Raumeinheiten im System hinterlegt sind, wie viele Indikatoren einzelne Themenbereiche aufweisen oder wie viele Indikatoren für die jeweiligen Raumeinheiten hinterlegt sind.
 
