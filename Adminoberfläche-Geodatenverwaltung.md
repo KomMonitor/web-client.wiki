@@ -92,7 +92,7 @@ Neue Raumeinheiten können mithilfe des Buttons ![Buttonerstellen](https://user-
 - ID Attributname*:
 	- Name des Attributs, welches eine eindeutige Bezeichnung der Raumeinheit enthält. Es empfiehlt sich hier eine numerische ID anstelle von textbasierten Klarnamen der Raumeinheiten zu verwenden, da bei letzterem oft unterschiedliche Schreibweisen oder Probleme mit Umlauten zu einer fehlerhaften Aktualisierung führen.
 - NAME Attributname*:
-	-Name des Attributs, welches den eindeutigen Namen der Raumeinheit enthält. Hiermit kann beispielsweise ein Feld mit den Namen von Stadtteilen gewählt werden.
+	- Name des Attributs, welches den eindeutigen Namen der Raumeinheit enthält. Hiermit kann beispielsweise ein Feld mit den Namen von Stadtteilen gewählt werden.
 - Lebenszeit-Beginn Attributname:
 	- Eintrag nur, falls die räumlichen Features über ein Attribut für den Lebenszeitraum (Beginn) verfügen.
 - Lebenszeit-Ende Attributname:
