@@ -120,7 +120,7 @@ Im nächsten Schritt zur erfolgreichen Einspielung eines Indikators werden Klass
 - Fehlende/NULL Werte beibehalten (als No
 	- Angabe, ob leere Attributwerte (NULL-Werte) übernommen werden. Diese werden wie NoData-Werte behandelt. Bei deaktivierter Option wird bei einem solchen Fall ein Fehler geworfen.
 
-##Mapping Export & Import
+## Mapping Export & Import
 Mithilfe des Buttons ![Button_Mappingexport](https://user-images.githubusercontent.com/57705514/98669642-ebc7e000-2351-11eb-9000-7fa75ab223db.png) können die Angaben über den Indikator in einem GeoJson exportiert und für zukünftige Implementierungen genutzt werden. 
 Liegt zu einem Indikator ein GeoJson mit der für KomMonitor benötigten Struktur vor, so kann mithilfe des Buttons: ![Button_Mappingimport](https://user-images.githubusercontent.com/57705514/98669647-ecf90d00-2351-11eb-8e67-d5694a06a598.png) die gesamten Mapping-Informationen eines Indikators per Klick importiert werden. Sämtliche Felder der zu den Angaben des Indikators werden somit aus dem GeoJson ausgelesen und automatisch im Portal ausgefüllt. 
 
