@@ -99,3 +99,7 @@ Neue Raumeinheiten können mithilfe des Buttons ![Buttonerstellen](https://user-
 	- Eintrag nur, falls die räumlichen Features über ein Attribut für den Lebenszeitraum (Ende) verfügen.
 
 
+## Mapping Import & Export
+Mithilfe des Buttons ![Button_Mappingexport](https://user-images.githubusercontent.com/57705514/98669642-ebc7e000-2351-11eb-9000-7fa75ab223db.png) können die Angaben über den räumlichen Datensatz in einem GeoJson exportiert und für zukünftige Implementierungen genutzt werden. 
+Liegt zu einer Raumeinheit ein GeoJson mit der für KomMonitor benötigten Struktur vor, so kann mithilfe des Buttons: ![Button_Mappingimport](https://user-images.githubusercontent.com/57705514/98669647-ecf90d00-2351-11eb-8e67-d5694a06a598.png) die gesamten Mapping-Informationen einer Raumeinheit per Klick importiert werden. Sämtliche Felder der zu den Angaben des räumlichen Datensatzes werden somit aus dem GeoJson ausgelesen und automatisch im Portal ausgefüllt. 
+
