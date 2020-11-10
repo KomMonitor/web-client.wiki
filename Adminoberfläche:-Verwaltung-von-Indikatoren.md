@@ -120,6 +120,16 @@ Im nächsten Schritt zur erfolgreichen Einspielung eines Indikators werden Klass
 - Fehlende/NULL Werte beibehalten (als No
 	- Angabe, ob leere Attributwerte (NULL-Werte) übernommen werden. Diese werden wie NoData-Werte behandelt. Bei deaktivierter Option wird bei einem solchen Fall ein Fehler geworfen.
 
+##Mapping Export & Import
+Mithilfe des Buttons ![Button_Mappingexport](https://user-images.githubusercontent.com/57705514/98669642-ebc7e000-2351-11eb-9000-7fa75ab223db.png) können die Angaben über den Indikator in einem GeoJson exportiert und für zukünftige Implementierungen genutzt werden. 
+Liegt zu einem Indikator ein GeoJson mit der für KomMonitor benötigten Struktur vor, so kann mithilfe des Buttons: ![Button_Mappingimport](https://user-images.githubusercontent.com/57705514/98669647-ecf90d00-2351-11eb-8e67-d5694a06a598.png) die gesamten Mapping-Informationen eines Indikators per Klick importiert werden. Sämtliche Felder der zu den Angaben des Indikators werden somit aus dem GeoJson ausgelesen und automatisch im Portal ausgefüllt. 
+
+## Indikatoren: Features fortführen
+Indikatoren können in KomMonitor sowohl skriptbasiert automatisch als auch manuell fortgeführt werden. Die manuelle Fortführung kann mithilfe der Funktion ‚Features fortführen‘ (![Feature_fortführen](https://user-images.githubusercontent.com/57705514/98670079-714b9000-2352-11eb-84e9-052b5f3242cf.png)) angesteuert werden. Der Nutzer erhält in dieser Funktion zunächst eine Übersicht der Features des ausgewählten Indikators. Hier besteht zudem die Möglichkeit, die Features des Indikators für eine bestimmte Raumeinheit zu löschen. Im nächsten Schritt erfolgt das Mapping, bei dem Angaben über den aktualisierten Indikator, aus dem die Features importiert werden, gemacht werden. Eine Übersicht der dort benötigten Schritte und Angaben kann in #Anlegen eines neuen Indikators eingesehen werden. 
+
+## Löschen eines Indikators
+Indikatoren können durch einen Klick auf den Button ![Löschen](https://user-images.githubusercontent.com/57705514/98670184-9d671100-2352-11eb-9e6a-a37276c1807c.png) gelöscht werden. Anschließend öffnet sich ein Fenster, in dem der zu löschende Indikator entweder durch Auswahl in der Listbox oder durch Eingabe in den Stichwortfilter ausgewählt werden kann. Zudem kann der Nutzer die Auswahl treffen, ob der gesamte Indikator oder nur einzelne Zeitschnitte oder einzelne Raumeinheiten des Indikators gelöscht werden sollen. Einzelne Zeitschnitte oder einzelne Raumeinheiten können per Klick selektiet werden. Wird der gesamte Indikator gelöscht, so werden auch sämtliche Indikatoren-Referenzen und Georessourcen-Referenzen auf den betroffene Indikator dauerhaft aus dem System entfernt. Etwaige Skripte, in denen der betroffene Indikator als Berechnungsgrundlage verwendet werden, werden ebenfalls ungültig und daher aus dem System gelöscht. Aus diesem Grund sind die etwaigen betroffenen Georessourcen-Referenzen, Indikatoren-Referenzen sowie Skripte zusätzlich in diesem Menü aufgeführt. 
+
 
 
 
