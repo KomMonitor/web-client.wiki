@@ -1,4 +1,3 @@
-# Adminoberfläche: Geodatenverwaltung
 Die Funktion zur Geodatenverwaltung unterteilt sich in drei Unterfunktionen. Es können Raumeinheiten, Indikatoren und Georessourcen verwaltet werden.
 
 ## Verwaltung der Raumeinheiten
