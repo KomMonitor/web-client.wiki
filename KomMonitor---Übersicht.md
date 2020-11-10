@@ -11,4 +11,4 @@ KomMonitor verfügt über gängige Analysetools zur Interpretations- und Entsche
 Der folgende Abschnitt soll eine Beschreibung der Administrationsoberfläche geben. Die Anmeldung erfolgt über den Button ![Button_Admin](https://user-images.githubusercontent.com/57705514/98658544-78b76d00-2343-11eb-8963-a0e258e11459.png)
  im oberen rechten Bildschirmrand der Anwendung. Dort wird der Nutzer aufgefordert seine Zugangsdaten einzugeben um schließlich zur Adminoberfläche zu gelangen. 
 
-[Zu der Adminoberfläche]()
+[Zu der Adminoberfläche](../wiki/Die-Adminoberfläche-von-KomMonitor)
