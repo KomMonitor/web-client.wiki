@@ -88,8 +88,8 @@ Im nächsten Schritt zur erfolgreichen Einspielung eines Indikators werden Klass
                     		- Bezeichnung der Spalte, in der die X-Koordinaten hinterlegt sind.
                 	- Spalte der Y-Koordinate
                     		- Bezeichnung der Spalte, in der die Y-Koordinaten hinterlegt sind.
-            	- GeoJson
-            	- Web Feature Service (WFS). Erfolgt der Import aus einem WFS, so müssen folgende zusätzliche Felder ausgefüllt werden:
+		- GeoJson
+		- Web Feature Service (WFS). Erfolgt der Import aus einem WFS, so müssen folgende zusätzliche Felder ausgefüllt werden:
                 	- Schema
                     		- WFS Schema 1.0.0 oder 1.1.0
                 	- Ort des Anwendungsschemas (SCHEMA-LOCATION)
