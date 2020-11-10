@@ -1,0 +1,5 @@
+# Übersicht der Funktionen in KomMonitor
+
+## Darstellungsfilter
+
+Hinter dem ersten Button verbirgt sich die Funktion „Darstellungsfilter“. Sie bietet verschiedene Filterfunktionen um hinsichtlich Wertebereiche oder räumlichen Bereichen zu filtern respektive zu selektieren. Mithilfe der Wertebereichsfilter können Einschränkungen der dargestellten Daten anhand der jeweiligen Wertebereiche vorgenommen werden um beispielsweise einen ungewünscht niedrigen Wertebereich auszublenden. Darüber hinaus ermöglicht KomMonitor eine dynamische Schwellenwertklassifizierung, bei der die dargestellten Features in zwei Kategorien (oberhalb des Schwellenwert und unterhalb des Schwellenwerts) unterteilt werden. Dies ermöglicht Anwendern eine einfache und schnelle Darstellung sowie Einschätzung kommunaler Zielwerte. Der Schwellenwert kann nach Belieben gewählt werden. Die Abbildung Dynamische Schwellenwertklassifizierung[[1]] zeigt die Klassifizierung für die Stadtteile Essens, die über beziehungsweise unter einem Schwellenwert von 20.000 Einwohnern liegen.
