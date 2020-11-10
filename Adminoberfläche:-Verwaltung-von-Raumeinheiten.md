@@ -78,7 +78,7 @@ Neue Raumeinheiten können mithilfe des Buttons ![Buttonerstellen](https://user-
 - Datenquelltyp:*
 	- Hier kann in einer Dropdown-Liste ausgewählt werden, aus welcher Datenquelle die Raumeinheit importiert werden soll.
 		- File:
-			-Auszuwählen, wenn die Raumeinheit in einer lokalen Datei vorliegt. Die Daten kann im darunterliegenden Fenster ausgewählt werden
+			- Auszuwählen, wenn die Raumeinheit in einer lokalen Datei vorliegt. Die Daten kann im darunterliegenden Fenster ausgewählt werden
 		- http:
 			- Auszuwählen, wenn die Raumeinheit im Web vorliegt. Die URL muss in das darunterliegende Fenster kopiert werden. 
 		- INLINE:
