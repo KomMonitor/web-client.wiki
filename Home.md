@@ -1,7 +1,12 @@
-# Das Webportal KomMonitor
-Die Anwendung verfolgt dabei das Ziel, eine überschaubare, logische, intuitiv bedienbare Dashboardarchitektur zu schaffen. Darüber hinaus existieren im Monitoringsystem Anwenderinteraktionen. Hierzu zählen verschiedene Filter- und Auswahlmöglichkeiten, die es dem Nutzer erlauben per Mausklick eine bestimmte räumliche Bezugsebene auszuwählen, wobei anschließend eine Interaktion mit der Kartendarstellung stattfindet, indem ein Polygon in der Karte gezeichnet wird, um ein bestimmtes Gebiet zu selektieren. Durch diese Selektion werden alle Datenauswertungen in der Karte und in den Diagrammen auf den gefilterten Bereich in der Karte beschränkt. Daten und Indikatoren können in KomMonitor auf verschiedenste Art visualisiert werden, da je nach Fragestellung unterschiedliche Visualisierungsformen gefordert sind. Beim Anwendungsstart von KomMonitor steht zunächst die kartographische Darstellung im Vordergrund. Dabei werden Choroplethenkarten, also ausgefüllte thematische Karten, verwendet, die Verhältnis- und Verteilungsdichte der jeweiligen räumlichen Bezugsebenen anzeigen (GISGeography 2016). Eine Zeitleiste am unteren Bildschirmrand enthält die verfügbaren Zeitschnitte des ausgewählten Indikators. Durch ein Klicken auf einen Beliebigen Punkt der Leiste oder durch verschieben de Auswahlknopfs kann der Zeitschnitt geändert werden.
-Die wichtigsten Metadaten zu dem jeweiligen Kartenbild befinden sich an dem oberen rechten Bildschirmrand. 
-Ein Infokasten zu den wichtigsten Metadaten beinhaltet eine kurze Beschreibung des Indikators, der zugrundeliegenden Methodik zur Berechnung des Indikators, die Datenquelle sowie Kontaktdaten zum Datenhalter und die dargestellte Raumebene. Diese lässt sich dort verändern und ist dementsprechend besonders stark hervorgehoben. Eine umfangreiche Version der Metadatenblätter sowie die gesamten Rohdaten sind zudem in diesem Kasten per Downloadfunktion für unterschiedliche Formate hinterlegt.
-Im unteren rechten Bildschirmrand befindet sich eine Indikatorenlegende, die die Zuordnung der Indikatorenwertebereiche zu den Darstellungsfarben abbildet. Über Radio-Buttons können dort unterschiedliche Klassifizierungsmethoden (Jenks, Gleiches Intervall, Quantile) ausgewählt werden. Eine Interpretationshilfe gibt zusätzlich Hinweise, wie der Nutzer die dargestellten Werte interpretieren kann. Das Portal verfügt zudem über die Funktion, den Indikatorendatensatz auf Ausreißer zu überprüfen. Werden ein oder mehrere Ausreißer erkannt, so erhält die Legende auch eine Checkbox, mit der Ausreißer gesondert markiert und von der Klassifizierung ausgeschlossen werden können. Die Ausreißer werden dabei mit Hilfe der Box Plot-Regel erkannt. Hierzu werden Werte, die außerhalb des dreifachen Interquartilsabstands liegen, als Ausreißer markiert. 
+# Home - Das Webportal KomMonitor
+Willkommen zu **KomMonitor** - dem open-source Monitoringwerkzeug zur integrierten Stadtentwicklung
 
-***
+Dieses Wiki ist dient der Dokumentation für Entwickler, die mit dem KomMonitor-Projekt arbeiten oder dazu beitragen.
+
+# Quick Navigation
+
+|  Über das Portal  |  Projekt & Community  |  Setup Guide    |  Technische Dokumentation   |
+| :-------------:|:-----------: | :------------------: | :-------------: |
+|  Über das Portal   | Projekt & Community    | Setup Guide  | Technische Dokumentation |
+|  Allgemeine Informationen über das Portal, die Funktionen und Zielsetzungen  |   Informationen über das Projekt, die Community und den Förderhintergrund   | Eine Step-by-Step Anleitung zur Implementierung von KomMonitor |   Detaillierte technische Dokumentation von KomMonitor   |
+
