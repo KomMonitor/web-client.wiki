@@ -5,6 +5,6 @@ Die Anwendung verfolgt das Ziel, eine überschaubare, logische, intuitiv bedienb
 # Die Funktionen von KomMonitor
 KomMonitor verfügt über gängige Analysetools zur Interpretations- und Entscheidungsunterstützung verschiedener Daten. Neben der Auswahl der Indikatoren und Georessourcen in Form von Points of Interest, Lines of Interest sowie Areas of Interest verfügt KomMonitor über eine Reihe an verschiedenen Funktionen
 
-[Zu den Funktionen]()
+[Zu den Funktionen](../wiki/Funktionen-von-KomMonitor)
 
 # Die Adminoberfläche von KomMonitor
