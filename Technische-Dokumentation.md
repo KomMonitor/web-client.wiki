@@ -1,3 +1,0 @@
-# Technische Dokumentation
-
-Technische Dokumentation
