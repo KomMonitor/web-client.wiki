@@ -26,11 +26,7 @@ Angular uses component-based architecture, which means each component should hav
 `export class ExampleComponent {}`<br/>
 
 
-
-
-
-
-Module Declaration:
+## Module Creation
 The kommonitor makes use of modules to provide and better structure and organization of the angular application and we can achieve that using the[ NgModules](https://angular.io/guide/architecture-modules). NgModules are containers for a cohesive block of code dedicated to an application domain, a workflow, or a closely related set of capabilities. They can contain components, service providers, and other code files whose scope is defined by the containing NgModule(https://angular.io/api/core/NgModule).
 
 `import { NgModule } from '@angular/core'; `<br/>
