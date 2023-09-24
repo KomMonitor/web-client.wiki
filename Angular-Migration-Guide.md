@@ -7,7 +7,7 @@ Guide that shows how to create a hybrid Angular application.
 # Migration Status
 | Component Name | Status      | Issues                                   |
 |----------------|-------------|------------------------------------------|
-| [infoModal](app/components/kommonitorUserInterface/kommonitorControls/infoModal)| closed | Closing the modal does not work properly |
+|([InfoModal](https://github.com/KomMonitor/web-client/wiki/Info-Modal))| closed | Closing the modal does not work properly |
 # Best practices
 
 ## component Creation
