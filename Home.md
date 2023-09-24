@@ -7,4 +7,6 @@ To overcome these challenges and take KomMonitor to the next level, I propose th
 
 This is the KomMonitor Web Client wiki. You'll find interesting documentations and guides for the topics listed below:
 * [Angular Migration Guide](https://github.com/KomMonitor/web-client/wiki/Angular-Migration-Guide): The Angular Migration Guide supports developer for migrating Web Client components from AngularJS to Angular.
-
+* [Angular App Module](https://github.com/KomMonitor/web-client/wiki/App-Module):The one of the most crucial part of the entire application is the AppModule
+* [Angular Services](https://github.com/KomMonitor/web-client/wiki/Services):Services are object instances that can be used in components 
+* [Angular Info Modal](https://github.com/KomMonitor/web-client/wiki/Info-Modal): one of the several components of the kommonitor web-client
