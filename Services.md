@@ -52,6 +52,7 @@ export class KommonitorElementVisibilityHelperService {
 <br>
 In AngularJS, dependency injection is done by specifying dependencies as strings in an array and then injecting them into the service function parameters
 ![dependency injection](https://angular.io/generated/images/guide/architecture/dependency-injection.png)
+
 ```
 angular
   .module('kommonitorElementVisibilityHelper', [])
@@ -157,4 +158,58 @@ this.controlsConfigService.getControlsConfig().pipe(
   } // ...
 });
 ```
+# Injecting a Service into a Component in AngularJS
 
+
+In AngularJS, services are injected into a component using the <b>$inject</b> property or the array notation.
+<br>
+```
+// AngularJS Component
+angular.module('myApp')
+  .component('myComponent', {
+    templateUrl: 'kommonitor-diagrams.template.html',
+    controller: ['$scope', 'kommonitorDataExchangeService', function ($scope, kommonitorDataExchangeService) {
+      // Use myService here
+    }]
+  });
+```
+
+In Angular, services are injected into a component in two ways <b>constructor Injection </b>or by making use of<b> @Inject Decorator</b>.
+
+<h5>By Constructor Injection </h5>
+<br>
+In Angular, you simply specify the service as a constructor parameter, and Angular's dependency injection system handles the rest
+
+```
+// Angular Component
+import { Component } from '@angular/core';
+import { kommonitorDataExchangeService } from 'util/genericServices/kommonitorDataExchangeService/kommonitor-data-exchange-service.module';
+
+@Component({
+  selector: 'app-my-component',
+  templateUrl: './my-component.component.html',
+})
+export class MyComponent {
+  constructor(private kommonitorDataExchangeService:kommonitorDataExchangeService) {
+    // Use myService here
+  }
+}
+```
+
+<h5>By using @Inject Decorator </h5>
+<br>
+In Angular, the @Inject decorator can be used to specify a token when multiple providers with the same type are available.
+
+```
+import { Component, Inject } from '@angular/core';
+import { kommonitorDataExchangeService } from 'util/genericServices/kommonitorDataExchangeService/kommonitor-data-exchange-service.module';
+@Component({
+  selector: 'app-my-component',
+  templateUrl: './my-component.component.html',
+})
+export class MyComponent {
+  constructor(@Inject(kommonitorDataExchangeService) private kommonitorDataExchangeService: any) {
+ 
+  }
+}
+```
