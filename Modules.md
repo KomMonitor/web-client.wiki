@@ -9,7 +9,7 @@ angular.module('infoModal', ['versionInfo']);
 ```
 
 ## Angular
-### Bootstrapping: Angular applications are typically bootstrapped by specifying the root module in the main.ts file, and Angular's module system takes care of loading the necessary components and services.
+<h3>Bootstrapping:</h3> Angular applications are typically bootstrapped by specifying the root module in the main.ts file, and Angular's module system takes care of loading the necessary components and services.
 
 ```
 import { NgModule } from '@angular/core';
