@@ -158,7 +158,7 @@ this.controlsConfigService.getControlsConfig().pipe(
   } // ...
 });
 ```
-# Injecting a Service into a Component in AngularJS
+# Injecting a Service into a Component in Angular
 
 
 In AngularJS, services are injected into a component using the <b>$inject</b> property or the array notation.
