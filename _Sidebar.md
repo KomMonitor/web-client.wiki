@@ -1,1 +1,1 @@
-AppModule
+AppModule[App Module](https://github.com/KomMonitor/web-client/wiki/App-Module)
